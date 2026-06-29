@@ -1,0 +1,5 @@
+name: cnn_dct
+timm_name: 'custom_cnn_dct'
+pretrained: false
+d_model: 512
+

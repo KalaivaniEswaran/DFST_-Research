@@ -1,0 +1,5 @@
+name: dual_stream_cnn
+timm_name: 'custom_dual_stream_cnn'
+pretrained: false
+d_model: 512
+

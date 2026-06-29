@@ -1,0 +1,9 @@
+name: dfst_leuk
+d_model: 512
+num_heads: 8
+num_hyst_blocks: 6
+mlp_ratio: 4
+sparse_k: 14
+attn_dropout: 0.1
+classifier_dropout: 0.3
+num_dct_coeffs: 35

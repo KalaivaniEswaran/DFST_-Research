@@ -1,0 +1,5 @@
+name: resnet50
+timm_name: 'resnet50'
+pretrained: true
+d_model: 2048
+
